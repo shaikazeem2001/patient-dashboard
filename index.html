@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard | Tech.Care</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="logo">
+      <span class="logo-icon">+</span>
+      <span class="logo-text">Tech.Care</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#">Overview</a>
+      <a href="#" class="active">Patients</a>
+      <a href="#">Schedule</a>
+      <a href="#">Message</a>
+      <a href="#">Transactions</a>
+    </nav>
+
+    <div class="user-info">
+      <img src="Assets/HealthCare Dashboard 2/senior-woman-doctor-and-portrait-smile-for-health-2023-11-27-05-18-16-utc.png" alt="Doctor Avatar" />
+      <div>
+        <strong>Dr. Jose Simmons</strong>
+        <span>General Practitioner</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="dashboard">
+
+    <aside class="sidebar">
+      <h2>Patients</h2>
+      <ul class="patient-list">
+      </ul>
+      
+</ul>
+
+    </aside>
+
+    <main class="content">
+
+      <section class="card">
+        <h2>Diagnosis History</h2>
+
+        <div class="chart-container">
+          <h3>Blood Pressure <span>Last 6 months</span></h3>
+          <canvas id="bloodPressureChart"></canvas>
+        </div>
+
+        <div class="vitals">
+          <div class="vital-card">
+            <img src="Assets/HealthCare Dashboard 2/respiratory rate.svg" alt="">
+            <h4>Respiratory Rate</h4>
+            <p class="value"><h2>bpm</h2></p>
+            <span>--</span>
+          </div>
+
+          <div class="vital-card">
+            <img src="Assets/HealthCare Dashboard 2/temperature.svg" alt="">
+            <h4>Temperature</h4>
+            <p class="value"><h2>F</h2></p>
+            <span>--</span>
+          </div>
+
+          <div class="vital-card">
+            <img src="Assets/HealthCare Dashboard 2/HeartBPM.svg" alt="">
+            <h4>Heart Rate </h4>
+            <p class="value"><h2>bpm</h2></p>
+            <span>--</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Diagnostic List</h2>
+        <table class="diagnostic-table">
+          <thead>
+            <tr>
+              <th>Problem/Diagnosis</th>
+              <th>Description</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </section>
+
+    </main>
+
+    <aside class="profile">
+      <img src="Assets/HealthCare Dashboard 2/Layer 2.png" alt="Patient Image" class="profile-img" />
+
+      <h2>--</h2>
+
+      <ul class="profile-info">
+        <li><img src="Assets/HealthCare Dashboard 2/BirthIcon.svg" alt=""><strong>Date of Birth:</strong> --</li>
+        <li><strong><img src="Assets/HealthCare Dashboard 2/FemaleIcon.svg" alt="">Gender:</strong> --</li>
+        <li><strong><img src="Assets/HealthCare Dashboard 2/PhoneIcon.svg" alt="">Contact:</strong> --</li>
+        <li><strong><img src="Assets/HealthCare Dashboard 2/PhoneIcon.svg" alt="">Emergency:</strong> --</li>
+        <li><strong><img src="Assets/HealthCare Dashboard 2/InsuranceIcon.svg" alt="">Insurance:</strong> --</li>
+      </ul>
+
+      <button class="primary-btn">Show All Information</button>
+      <h2>Lab Results</h2>
+<ul class="lab-results">
+    <img src="Assets/HealthCare Dashboard 2/download_FILL0_wght300_GRAD0_opsz24 (1).svg" alt="">
+    </aside>
+    
+
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
